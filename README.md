@@ -9,10 +9,15 @@ policies followed by all members of our game development studio.
 Resources for new studio members, including account
 configuration and development environment setup.
 
-## Development Standards
+## Development Conventions
 
-Conventions and expectations for maintaining consistent,
-readable, and maintainable projects.
+Established conventions for maintaining consistent, readable,
+and maintainable projects across the studio.
+
+All studio members are required to follow these conventions
+unless an exception has been approved by the instructor.
+
+- [Unity Style Guide](conventions/unity-style-guide.md)
 
 ## Standard Operating Procedures
 
