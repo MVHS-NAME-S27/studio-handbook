@@ -4,10 +4,15 @@
 The Studio Handbook establishes the standards, procedures, and
 policies followed by all members of our game development studio.
 
+
 ## Onboarding
 
-Resources for new studio members, including account
-configuration and development environment setup.
+Resources and procedures for new studio members.
+
+- [Getting Started](onboarding/getting-started.md)
+- [GitHub Account Setup](onboarding/github-account-setup.md)
+- [Development Tools](onboarding/development-tools.md)
+
 
 ## Development Conventions
 
