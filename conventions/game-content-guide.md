@@ -34,5 +34,5 @@ The [Unity Asset Store](https://assetstore.unity.com/) is a great place to find 
 - Do not use characters, music, or art taken from other games, movies, or shows. **Finding something online does not make it free to use.**
 - Store assets using the `MVHS Asset Pipeline Manager`, not in GitHub.
  
-If you use AI to create an asset, follow the rules in **Using AI Responsibly** too.
+If you use AI to create an asset, follow the rules in [Using AI Responsibly](https://github.com/MVHS-NAME-S27/studio-handbook/blob/main/conventions/ai-use-guide.md) too.
  
